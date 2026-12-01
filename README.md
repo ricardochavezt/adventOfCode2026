@@ -1,2 +1,3 @@
-# adventOfCode2026
-my solutions for the 2026 Advent of Code challenge
+# Advent of Code2 026
+
+Here are my solutions for the 2026 Advent of Code challenge. Let's see how far I go this year :D
